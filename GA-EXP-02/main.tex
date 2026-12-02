@@ -1,0 +1,94 @@
+\pdfmapfile{+lm.map}
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[provide=*,spanish]{babel}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage{lmodern}
+\usepackage[table]{xcolor}
+\usepackage{tabularx,array}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{azul}{HTML}{17365D}
+\definecolor{fondo}{HTML}{E7EDF4}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.18}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\footnotesize ISR-401 | CES | GA-SUM-02 / EXP-1}
+\fancyfoot[R]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+{\Large\bfseries\color{azul} Informe de coevaluación -- Equipo FNR}\par\medskip
+\textbf{Evaluador:} Angelo Maximiliano Espinoza Pivaque\\
+\textbf{Equipo del evaluador:} CES \quad \textbf{Equipo evaluado:} FNR\\
+\textbf{Actividad:} GA-SUM-02 / EXP-1\\
+\textbf{Fecha consignada en el original:} 21 de noviembre de 2026 (por confirmar)\\
+\textbf{Tema:} Técnicas de elicitación y herramientas automatizadas de apoyo a la Ingeniería de Requerimientos (Demostración con StrictDoc sobre el PFC Pauly Creative's Craft)
+
+\begingroup\small
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.4cm}|c|c|>{\raggedright\arraybackslash}X|}
+\hline\rowcolor{fondo}\textbf{Criterio}&\textbf{Peso}&\textbf{Nivel*}&\textbf{Evidencia registrada y precisión de la revisión}\\\hline
+D1. Cumplimiento & 10 & 3 & Presentó la agenda en la diapositiva 2 y mostró la demostración en StrictDoc (diapositivas 11--13), aunque al exponer solo pasó rápido por las láminas finales. \\\hline
+D2. Conceptos & 20 & 2 & Mencionó entrevista semiestructurada, observación no participante y triangulación (diapositivas 5--7), pero repitió casi textualmente lo que decía la lámina sin profundizar más allá. \\\hline
+D3. Desarrollo técnico & 15 & 2 & En la diapositiva 8 mostró una tabla comparativa con 7 criterios (enfoque, formato, trazabilidad, etc.), pero en la diapositiva 11 la captura del archivo .sdoc salió cortada y con texto superpuesto. \\\hline
+D4. Análisis & 20 & 3 & En la diapositiva 10 justificó StrictDoc frente a Jira/EA por tener un equipo reducido y usuaria única ( PI-01 ), aunque el análisis de riesgos fue breve. \\\hline
+D5. Comunicación & 25 & 2 & Expuso un solo integrante toda la presentación de 17 láminas; se notó lectura frecuente de diapositivas y poco espacio para desarrollar con calma cada parte. No se registraron duración exacta ni una pregunta técnica con su respuesta; estos datos deben confirmarse con los apuntes de la sesión. \\\hline
+D6. Fuentes & 10 & 3 & Incluyó 8 referencias en formato IEEE (diapositivas 16-17) y declaración de IA (diapositiva 15). El informe original no precisa si cada dato y captura tenía fuente visible con autor, año y URL o norma; se debe confirmar este indicador antes de cerrar D6. \\\hline
+\end{tabularx}\endgroup
+
+\textbf{Nota sugerida provisional:} (30 + 40 + 30 + 60 + 50 + 30) / 40 = 6,00/10.
+
+{\footnotesize * Se conservan los niveles originales. Deben revisarse donde la evidencia no cubre todos los indicadores; cualquier cambio de nivel exige recalcular la nota.}
+
+\textbf{Retroalimentación constructiva}\par Fortaleza: Logró sostener toda la exposición en solitario y mostrar la cadena de trazabilidad N-01  $\rightarrow$  RF- 01  $\rightarrow$  CP-01 en la vista HTML exportada de StrictDoc (diapositiva 13). Mejora: Repartir la exposición entre integrantes y cuidar las capturas técnicas; en la diapositiva 11 el código .sdoc está cortado y encimado. Se comprueba revisando que las capturas se vean completas y legibles y que más de una persona exponga.
+\newpage
+{\Large\bfseries\color{azul} Informe de coevaluación -- Equipo BCCH}\par\medskip
+\textbf{Evaluador:} Angelo Maximiliano Espinoza Pivaque\\
+\textbf{Equipo del evaluador:} CES \quad \textbf{Equipo evaluado:} BCCH\\
+\textbf{Actividad:} GA-SUM-02 / EXP-1\\
+\textbf{Fecha consignada en el original:} 21 de noviembre de 2026 (por confirmar)\\
+\textbf{Tema:} IA generativa como apoyo a la elicitación: Capacidades, límites y riesgos (Tema 08 --- Caso PrintFlow)
+
+\begingroup\small
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.4cm}|c|c|>{\raggedright\arraybackslash}X|}
+\hline\rowcolor{fondo}\textbf{Criterio}&\textbf{Peso}&\textbf{Nivel*}&\textbf{Evidencia registrada y precisión de la revisión}\\\hline
+D1. Cumplimiento & 10 & 3 & Cubrió fundamentos de IR e IA generativa (diapositivas 2-4) y presentó una aplicación sobre PrintFlow (diapositivas 6-10). Se registró una ejecución con un modelo gratuito; esto no constituye por sí solo un incumplimiento de D1. \\\hline
+D2. Conceptos & 20 & 2 & Definió IA generativa, LLM y prompt en la diapositiva 3. Este registro no identifica tres términos de Ingeniería de Requerimientos empleados con exactitud ni su relación con una norma o marco de referencia; debe completarse con las observaciones del evaluador. \\\hline
+D3. Desarrollo técnico & 15 & 1 & En la diapositiva 8 solo mostró una corrida de prompt en Gemini gratuito sin comparar herramientas ni probar variaciones, reconociendo en la diapositiva 10 que no hubo comparativa real. \\\hline
+D4. Análisis & 20 & 3 & En la diapositiva 9 revisó los 9 requisitos candidatos ( RC-01 a RC-09 ) y señaló reglas sin respaldo como RC-02 , aunque faltó explicar cómo aterrizar esas correcciones con los interesados. \\\hline
+D5. Comunicación & 25 & 2 & Contreras expuso sin compañeros, con lectura de los fragmentos generados por IA en las diapositivas 8 y 9 y ritmo algo irregular en la transición entre teoría y caso práctico. No se registraron duración exacta ni una pregunta técnica con su respuesta; estos datos deben confirmarse con los apuntes de la sesión. \\\hline
+D6. Fuentes & 10 & 3 & Presentó 5 referencias (diapositiva 12) y declaración de IA (diapositiva 11). En las diapositivas 6-7 utilizó documentos internos del caso; su carácter interno no es un defecto por sí mismo. Falta precisar si los datos y capturas tenían las fuentes visibles exigidas. \\\hline
+\end{tabularx}\endgroup
+
+\textbf{Nota sugerida provisional:} (30 + 40 + 15 + 60 + 50 + 30) / 40 = 5,62/10.
+
+{\footnotesize * Se conservan los niveles originales. Deben revisarse donde la evidencia no cubre todos los indicadores; cualquier cambio de nivel exige recalcular la nota.}
+
+\textbf{Retroalimentación constructiva}\par Fortaleza: En la diapositiva 9 revisó críticamente la salida de la IA y detectó que RC-02 asumía una revocación automática sin respaldo en F01-F05. Mejora: Incorporar una comparación de dos herramientas o técnicas con al menos tres criterios explícitos; probar distintos prompts puede complementar el análisis, pero no sustituye esa comparación.
+\newpage
+{\Large\bfseries\color{azul} Informe de coevaluación -- Equipo AALM}\par\medskip
+\textbf{Evaluador:} Angelo Maximiliano Espinoza Pivaque\\
+\textbf{Equipo del evaluador:} CES \quad \textbf{Equipo evaluado:} AALM\\
+\textbf{Actividad:} GA-SUM-02 / EXP-1\\
+\textbf{Fecha consignada en el original:} 21 de noviembre de 2026 (por confirmar)\\
+\textbf{Tema:} TraceCloud: Gestión y trazabilidad de requisitos de software (Aplicación en Fabro Arriendos --- Tema 7)
+
+\begingroup\small
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.4cm}|c|c|>{\raggedright\arraybackslash}X|}
+\hline\rowcolor{fondo}\textbf{Criterio}&\textbf{Peso}&\textbf{Nivel*}&\textbf{Evidencia registrada y precisión de la revisión}\\\hline
+D1. Cumplimiento & 10 & 4 & Recorrió fundamentos (diapositiva 2), TraceCloud (diapositivas 3-6), comparación (diapositiva 7) y 5 capturas de demostración en Fabro Arriendos (diapositivas 9-13). Las capturas no permiten confirmar por sí solas una demostración en vivo; debe precisarse qué se mostró durante la sesión. \\\hline
+D2. Conceptos & 20 & 3 & Distinguió elicitación, gestión y trazabilidad, así como conocimiento consciente e implícito en la diapositiva 2 y los roles de Fabro Arriendos en la diapositiva 8, aunque con explicaciones algo breves en ciertas láminas. \\\hline
+D3. Desarrollo técnico & 15 & 3 & Mostró capturas de TraceCloud y la alerta SUSPECT al editar BR-1 (diapositiva 13). La comparación con Jira (diapositiva 7) incluyó propósito, trazabilidad y alcance: tres criterios, por lo que cumple ese mínimo. Se debe valorar por separado la presencia de fuentes visibles. \\\hline
+D4. Análisis & 20 & 3 & Indicó cuándo conviene o no usar TraceCloud (diapositiva 5) y advirtió sobre ReqIF y la necesidad de revisión humana (diapositiva 14), sin profundizar tanto en costos o curva de adopción. \\\hline
+D5. Comunicación & 25 & 3 & Participaron todos los integrantes de forma ordenada, con diapositivas claras y legibles (diapositivas 1--16), aunque en tramos puntuales se notó apoyo en guion o lectura breve. No se registraron duración exacta ni una pregunta técnica con su respuesta; estos datos deben confirmarse con los apuntes de la sesión. \\\hline
+D6. Fuentes & 10 & 4 & Incluyó 8 referencias con autores, años y DOI/URL en las diapositivas 15-16, además de declaración de IA en la diapositiva 14. Falta confirmar si cada dato, estadística y captura tenía una fuente visible donde se utilizó; la bibliografía final no demuestra por sí sola el nivel 4. \\\hline
+\end{tabularx}\endgroup
+
+\textbf{Nota sugerida provisional:} (40 + 60 + 45 + 60 + 75 + 40) / 40 = 8,00/10.
+
+{\footnotesize * Se conservan los niveles originales. Deben revisarse donde la evidencia no cubre todos los indicadores; cualquier cambio de nivel exige recalcular la nota.}
+
+\textbf{Retroalimentación constructiva}\par Fortaleza: La demostración registrada en la diapositiva 13 muestra la marca SUSPECT y la relación BR-1, FR-1 y TC-1/TC-2, lo que facilita explicar el impacto de un cambio. Mejora: Ampliar la comparación de la diapositiva 7 con costos y curva de aprendizaje, si aportan a la decisión del caso. Los tres criterios existentes ya cumplen el mínimo exigido.
+\end{document}

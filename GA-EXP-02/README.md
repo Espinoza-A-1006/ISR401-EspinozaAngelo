@@ -7,7 +7,7 @@
 
 ## Contenido
 
-El archivo [informes_coevaluacion.pdf](informes_coevaluacion.pdf) reúne tres informes individuales, de una página cada uno, correspondientes a los equipos FNR, BCCH y AALM.
+El archivo [main.pdf](main.pdf) reúne tres informes individuales, de una página cada uno, correspondientes a los equipos FNR, BCCH y AALM.
 
 Cada informe incluye identificación, niveles de D1 a D6, evidencias registradas, cálculo de la nota sugerida y retroalimentación constructiva.
 
@@ -27,9 +27,40 @@ Los datos no registrados no deben reconstruirse como si hubieran sido observados
 
 Nota sobre 10 = (10*n1 + 20*n2 + 15*n3 + 20*n4 + 25*n5 + 10*n6) / 40.
 
-## Consulta del documento
+## Archivos
 
-El PDF puede abrirse directamente en GitHub o descargarse. Esta carpeta no incluye un archivo LaTeX ni un procedimiento de compilación; el documento incluido es un PDF revisado.
+- `main.tex`: fuente editable en LaTeX.
+- `main.pdf`: informe compilado de tres páginas, una por equipo.
+- `README.md`: descripción, estado e instrucciones de compilación.
+
+## Compilación local
+
+Se requiere TeX Live o MiKTeX con pdfLaTeX y los paquetes `inputenc`, `fontenc`, `babel`, `geometry`, `lmodern`, `xcolor`, `tabularx`, `array`, `fancyhdr` y `hyperref`. La fuente utiliza la clase `article`. No se requiere BibTeX ni Biber.
+
+Desde la raíz del repositorio personal, en PowerShell:
+
+```powershell
+cd GA-EXP-02
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+Invoke-Item .\main.pdf
+```
+
+Si la carpeta está dentro de otro directorio, ajusta el primer comando. Si ya estás dentro de `GA-EXP-02`, omítelo. `Invoke-Item` abre el PDF en Windows; no forma parte de la compilación.
+
+## Compilación en Overleaf
+
+1. Crear un proyecto en blanco.
+2. Subir `main.tex`.
+3. Seleccionar `main.tex` como archivo principal y pdfLaTeX como compilador.
+4. Pulsar Recompilar y revisar las tres páginas.
+5. Descargar el PDF y guardarlo como `main.pdf`.
+
+## Comprobación
+
+Comprobar que aparecen los tres equipos, los seis criterios, los cálculos y la retroalimentación; revisar que no haya texto fuera de los márgenes y que el PDF corresponda a la última versión del fuente.
+
+Los archivos auxiliares `.aux`, `.log` y `.out` se regeneran al compilar y no se incluyen en esta carpeta de entrega.
 
 ## Reglas de la actividad
 
